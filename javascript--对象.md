@@ -22,10 +22,11 @@ var x=message.length
 **访问对象的方法**
 ```
 objectName.methodName()
-`var message='hello world'`
-`var x=message.toUpperCase()`
-`#输出x为 HELLO WORLD`
+var message='hello world'
+var x=message.toUpperCase()
+#输出x为 HELLO WORLD
 ```
+
 **2.  对象的创建方式是用关键字 new 后面跟上实例化的类的名字：**
 ```
 `var oObject = new Object();`
