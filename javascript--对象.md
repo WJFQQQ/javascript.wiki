@@ -101,3 +101,16 @@ RegExp 对象表示正则表达式，它是对字符串执行模式匹配的强�
 更多内容：http://www.w3school.com.cn/jsref/jsref_obj_regexp.asp
 }
 ```
+
+B：内置对象
+{
+只定义了两个内置对象，即 Global 和 Math （它们也是本地对象，根据定义，每个内置对象都是本地对象）。
+}
+
+
+C：宿主对象
+{
+所有非本地对象都是宿主对象（host object），即由 ECMAScript 实现的宿主环境提供的对象。
+所有 BOM 和 DOM 对象都是宿主对象。
+}
+**更对对象的信息：http://www.w3school.com.cn/js/pro_js_object_types.asp**
