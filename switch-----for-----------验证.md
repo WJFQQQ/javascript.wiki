@@ -20,3 +20,6 @@ for (var i=0;i<cars.length;i++)
 document.write(cars[i] + "<br>");
 }
 ```
+
+3.验证
+http://www.w3school.com.cn/js/js_form_validation.asp
