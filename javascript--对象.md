@@ -1,13 +1,15 @@
 ** 1. JavaScript 中的几乎所有事务都是对象：字符串、数字、数组、日期、函数，等等。**
 本例创建名为 "person" 的对象，并为其添加了四个属性：
-`<script>`/
-`person= new Object()`/
-`person.firstname='wang';`/
-`person.lastname='jf';`
-`person.age=56;`
-`person.eyecolor='blue'`
-`document.write(person.firstname+person.lastname+'is'+person.age+'years old')`
-`</script>`
+```
+<script>
+person= new Object()
+person.firstname='wang';
+person.lastname='jf';
+person.age=56;
+person.eyecolor='blue'
+document.write(person.firstname+person.lastname+'is'+person.age+'years old')
+</script>
+```
 
 **访问对象属性的语法：**
 objectName.propertyName
