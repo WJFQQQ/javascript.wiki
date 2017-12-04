@@ -13,15 +13,15 @@ document.write(person.firstname+person.lastname+'is'+person.age+'years old')
 
 **访问对象属性的语法：**
 objectName.propertyName
-例如： 
 ```
 var message='hello world'
 var x=message.length
 #输出的x为 message的长度
+```
 
 **访问对象的方法**
-```
 objectName.methodName()
+```
 var message='hello world'
 var x=message.toUpperCase()
 #输出x为 HELLO WORLD
