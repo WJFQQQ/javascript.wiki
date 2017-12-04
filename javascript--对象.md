@@ -113,4 +113,8 @@ C：宿主对象
 所有非本地对象都是宿主对象（host object），即由 ECMAScript 实现的宿主环境提供的对象。
 所有 BOM 和 DOM 对象都是宿主对象。
 }
+
+
 **更对对象的信息：http://www.w3school.com.cn/js/pro_js_object_types.asp**
+
+
