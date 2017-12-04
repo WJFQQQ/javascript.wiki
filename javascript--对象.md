@@ -27,13 +27,16 @@ objectName.methodName()
 `#输出x为 HELLO WORLD`
 ```
 **2.  对象的创建方式是用关键字 new 后面跟上实例化的类的名字：**
-
+```
 `var oObject = new Object();`
 `var oStringObject = new String();`
+```
 
 对象废除: 
+```
 `var oObject = new Object;`
 `oObject = null;`
+```
 
 **3.对象类型**
 一般来说，可以创建并使用的对象有三种：本地对象、内置对象和宿主对象。
