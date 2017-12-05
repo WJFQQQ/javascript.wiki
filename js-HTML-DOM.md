@@ -1,4 +1,4 @@
-1.HTML DOM （文档对象模型）
+**1.HTML DOM （文档对象模型）**
 
 当网页被加载时，浏览器会创建页面的文档对象模型（Document Object Model）。
 
@@ -7,7 +7,7 @@ HTML DOM 模型被构造为对象的树。
 ![](http://www.w3school.com.cn/i/ct_htmltree.gif)
 
 
-2. DOM - 改变 HTML
+**2. DOM - 改变 HTML**
 
 修改 HTML 内容的最简单的方法时使用 innerHTML 属性。
 如需改变 HTML 元素的内容，请使用这个语法：
@@ -51,4 +51,4 @@ element.innerHTM= New header
 </html>
 ```
 
-3.改变 html样式（css）:
+**3.改变 html样式（css）:**
