@@ -52,3 +52,14 @@ element.innerHTM= New header
 ```
 
 **3.改变 html样式（css）:**
+
+如需改变 HTML 元素的样式，请使用这个语法：`document.getElementById(id).style.property=new style`
+
+例如:
+```
+<p id='a'>Hello World</p>
+<script>document.getElementById('a').style.color='blue'</script>
+```
+
+**4.事件**
+
